@@ -1,19 +1,20 @@
 # GymPartner
 
-## Build an application that can be accessed by users through a web browser. This gym-themed application should allow users to do the following:
+## Build an application that can be accessed by users through a web browser or using a mobile app. At a minimum, this gym-themed application should allow users to do the following:
 
-- Sign-up/create an account (if new user) or login in (if existing user) 
+- Sign-up/create an account (if new user) or login in (if existing user)
 - Log workouts
 - View workout history
-- View the details of individual workouts
+- View and edit the details of their individual workouts
 - Upload pictures and videos (selfies, PR videos, etc)
-- Track their bodyweight
-- View graphs/charts of performance over a given time period
-- Get AI recommendations on how to improve their current performance and predictions for 1RMs
-- Receive email reminders when inactivity > 7 days. It will use aggressive threatening language to motivate the weak of heart.
-- Displays all-time PRs for any given exercise.
-
-Additionally, this application should be secure, resilient, highly-available, performant, and as low cost as possible.
+- Track their bodyweight changes over time
+- View graphs/charts of their gym performance and/or body weight trends over time
+- Get AI recommendations on how to improve their current performance and predictions for 1RMs based on their workout history
+- Receive email reminders when inactive for more than 7 days
+- Allow users to select a "notification tone" (Example: aggressive language, encouraging language, etc.)
+- Displays all-time PRs for any given exercise
+- 
+Additionally, this application should be secure, resilient, highly-available, performant, and low cost.
 
 ![App Screenshot](docs/GymPartnerSystemArchitecture.png)
 
