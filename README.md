@@ -13,7 +13,7 @@
 - Receive email reminders when inactive for more than 7 days
 - Allow users to select a "notification tone" (Example: aggressive language, encouraging language, etc.)
 - Displays all-time PRs for any given exercise
-- 
+  
 Additionally, this application should be secure, resilient, highly-available, performant, and low cost.
 
 ![App Screenshot](docs/GymPartnerSystemArchitecture.png)
