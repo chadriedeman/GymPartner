@@ -1,6 +1,7 @@
 # GymPartner
 
-## Build an application that can be accessed by users through a web browser or using a mobile app. At a minimum, this gym-themed application should allow users to do the following:
+## Requirements: 
+### Build an application that can be accessed by users through a web browser or using a mobile app. At a minimum, this gym-themed application should allow users to do the following:
 
 - Sign-up/create an account (if new user) or login in (if existing user)
 - Log workouts
@@ -16,6 +17,7 @@
   
 Additionally, this application should be secure, resilient, highly-available, performant, and low cost.
 
+## Design Documents:
 ![App Screenshot](docs/GymPartnerSystemArchitecture.png)
 
 ![App Screenshot](docs/GymPartnerDatabaseSchema.png)
